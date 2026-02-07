@@ -168,7 +168,7 @@ You can deploy this Spring Boot application on:
 Railway will give a public URL like:
 
 ```
-https://your-app-name.up.railway.app/items
+[https://your-app-name.up.railway.app/items](https://items-management-system-production.up.railway.app/)
 ```
 
 ---
